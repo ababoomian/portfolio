@@ -16,7 +16,7 @@ export const profile = {
 };
 
 export const stats = [
-  { label: "Years building", value: "4+" },
+  { label: "Years building", value: "2+" },
   { label: "IoT devices managed", value: "30+" },
   { label: "Admin work reduced", value: "60%" },
   { label: "Languages spoken", value: "3" },
